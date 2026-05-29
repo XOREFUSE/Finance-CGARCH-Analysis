@@ -3,7 +3,7 @@ library(rugarch)
 
 #### 读数据
 
-data <- read.csv("/Users/xo/Documents/R/金融统计论文/Tencent returns.csv")
+data <- read.csv("your log-return data file path here.csv")
 log_return <- data$log_return
 
 #### 数据预处理
